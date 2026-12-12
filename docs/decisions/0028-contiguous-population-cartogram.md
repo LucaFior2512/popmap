@@ -56,3 +56,5 @@ Option A, every year precomputed, morphed in the browser.
 - Each year's map is computed on its own, so a unit that barely changed can still wobble slightly between years. Starting each year from the previous one would remove the wobble but make results depend on the order of computation.
 
 Amended on 11 December 2026, at the owner's request: the dashed base-year outlines are removed. Over a full map they made the colours hard to read; the colour already says how much each place changed.
+
+Amended on 12 December 2026 (ADR 0041): the grid now takes each unit's people by the share of each cell it covers, not by which unit lies under the cell's centre, and a year missing from a unit's series is interpolated for its size. Both made places pulse when the years were played.
