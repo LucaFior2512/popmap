@@ -44,6 +44,6 @@ Status values: **Proposed** (written, waiting for the owner's agreement), **Acce
 | [0038](0038-square-root-colour-ramp.md) | Colour: a square-root ramp on each side of the scale | Accepted |
 | [0039](0039-population-density.md) | Population density as a measure, on a log scale, with measured areas | Accepted |
 | [0040](0040-relative-to-the-place-in-focus.md) | "Relative to" compares with the place in focus: the world, the EU or Italy | Accepted |
-| [0041](0041-cartogram-steady-between-years.md) | Population cartogram: count every unit on the grid, and fill gaps in a series, so places do not pulse | Proposed |
+| [0041](0041-cartogram-steady-between-years.md) | Population cartogram: count every unit on the grid, and fill gaps in a series, so places do not pulse | Accepted |
 
 All facts about external sources in these records were checked against the live sources on 3 December 2026. The raw responses were kept outside the repository; the queries are given in full so they can be re-run.

@@ -1,6 +1,6 @@
 # 0041. Population cartogram: count every unit on the grid, and fill gaps in a series, so places do not pulse
 
-Status: Proposed (12 December 2026)
+Status: Accepted (12 December 2026). The owner approved the change on review of the pull request.
 
 ## Context
 
